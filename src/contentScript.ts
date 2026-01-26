@@ -22,11 +22,6 @@ const walkWidth = 56;
 const flyWidth = 110;
 const flyDistance = 250;
 
-const toBoolean = (value: unknown, fallback: boolean) =>
-  typeof value === "boolean" ? value : fallback;
-const toNumber = (value: unknown, fallback: number) =>
-  typeof value === "number" && Number.isFinite(value) ? value : fallback;
-
 const createGoose = () => {
   const goose = document.createElement("img");
   goose.className = "goose-chaser";
