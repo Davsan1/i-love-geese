@@ -1,0 +1,13 @@
+.goose-chaser {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 56px;
+  height: auto;
+  display: block;
+  pointer-events: none;
+  z-index: 2147483647;
+  transform: translate(0, 0);
+  transition: transform 0.02s linear;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.886));
+}
