@@ -10,6 +10,7 @@
 ## Build
 1) `npm install`
 2) `npm run build`
+After the build, it should create a dist folder which you will use to load in Chrome. 
 
 ## Load in Chrome
 1) Open `chrome://extensions`
