@@ -63,3 +63,29 @@ body {
   width: 100%;
   accent-color: #f08c2e;
 }
+
+.mode {
+  display: grid;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #fff1c5;
+}
+
+.mode-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mode select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #f0c98c;
+  background: #fff9e8;
+  color: #2f1c0c;
+  font-size: 13px;
+  font-weight: 600;
+}
